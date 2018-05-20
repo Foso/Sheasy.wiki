@@ -1,0 +1,1 @@
+To configure the swaggerUI you just have to edit the swagger.yaml file inside <kbd>/src/main/assets/swagger/swagger/swagger.yaml</kdb>. 
