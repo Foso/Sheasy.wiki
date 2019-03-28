@@ -1,5 +1,5 @@
 # Run the client
-Use `./gradlew -t webpack-run` inside the <kbd>web</kbd> folder. The Client will be hosted at http://localhost:8080/#/
+Use `./gradlew -t webpack-run` inside the <kbd>Sheasy</kbd> folder. The Client will be hosted at http://localhost:8080/#/
 
 When the client is hosted at "localhost" all network calls will be redirected to the **testingAddress**, which is configured in **ApiConfig.kt**. Otherwise all calls will be send to the ip address where your server is running.
 
