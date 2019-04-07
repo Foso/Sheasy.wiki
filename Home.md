@@ -1,4 +1,6 @@
 Welcome to the Sheasy wiki!
+# How to user
+* [Start the server](https://github.com/Foso/Sheasy/wiki/Start-the-server)
 
 # How to build
 
