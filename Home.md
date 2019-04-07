@@ -1,6 +1,8 @@
 Welcome to the Sheasy wiki!
 # How to use
 * [Start the server](https://github.com/Foso/Sheasy/wiki/Start-the-server)
+* [Download Apks](https://github.com/Foso/Sheasy/wiki/Download-Apks)
+* [Download Files](https://github.com/Foso/Sheasy/wiki/Download-Files)
 
 # How to build
 
