@@ -8,7 +8,7 @@
 
 5) Go to Files
  <p align="left">
-  <img src ="https://raw.githubusercontent.com/Foso/Sheasy/develop/documentation/screenshots/files/files_web_v0.1.png" height=500 /></p>
+  <img src ="https://raw.githubusercontent.com/Foso/Sheasy/develop/docs/screenshots/files/files_web_v0.1.png" height=500 /></p>
 6) Open the Folder where you want to put the file
 7) Click on the Upload Button and select a file
 
